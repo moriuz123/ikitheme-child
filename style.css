@@ -1,0 +1,14 @@
+/*
+Theme Name: Ikitheme Child
+Theme URI: http://belajar.kie:8080/
+Template: ikitheme
+Author: moriuz123
+Author URI: https://github.com/moriuz123
+Description: Child theme dari Ikitheme
+Version: 1.0.0
+Text Domain: ikitheme-child
+*/
+/* Test — ubah warna background body */
+body {
+    background: #e8f4f8;
+}
